@@ -1,0 +1,8 @@
+* {
+    font-family: 'roboto', sans-serif;
+    box-sizing: border-box;
+}
+
+.content {
+    padding: 1rem;
+}
