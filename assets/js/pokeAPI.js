@@ -1,4 +1,4 @@
-const pokeApi = {}
+ const pokeApi = {}
 
 pokeApi.getPokemonDetail = (pokemon) => {
     return fetch(pokemon.url)
