@@ -196,6 +196,49 @@
     filter: brightness(0.95);
 }
 
+.pokemon-details {
+    display: flex;
+    justify-content: center;
+}
+
+.pokemon-details .pokemon {
+    width: 100%;
+    max-width: 420px;
+    margin-top: 1rem;
+}
+
+.stats-list {
+    padding-left: 1.25rem;
+    margin: 0.75rem 0 0;
+}
+
+.stats-list li {
+    margin-bottom: 0.35rem;
+    color: #ffffff;
+}
+
+.stats-list li span {
+    font-weight: 400;
+}
+
+.pokemon-back-button {
+    display: block;
+    margin: 0 auto 1rem;
+    background-color: #45b41a;
+    color: #ffffff;
+    border: none;
+    border-radius: 0.75rem;
+    padding: 0.7rem 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 4px 0 rgba(0, 0, 0, 0.25);
+}
+
+.pokemon-back-button:hover {
+    filter: brightness(1.05);
+    transform: translateY(-1px);
+}
+
 @media (max-width: 350px) {
     .pokemon-list {
         grid-template-columns: 1fr;

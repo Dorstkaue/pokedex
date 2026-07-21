@@ -12,7 +12,7 @@ function convertPokemonToLi(pokemon) {
         : "";
 
     return `
-        <li class="pokemon ${types[0]}">
+        <li class="pokemon ${types[0]}" data-id="${pokemon.id}">
             <span class="number">#${String(pokemon.order).padStart(3, "0")}</span>
             <span class="name">${pokemon.name}</span>
             <div class="img-container">
@@ -31,6 +31,17 @@ function loadPokemonItens(offset, limit) {
         pokemonList.innerHTML = pokemons.map(convertPokemonToLi).join("");
     });
 }
+
+pokemonList.addEventListener("click", (event) => {
+    const item = event.target.closest(".pokemon");
+
+    if (!item) {
+        return;
+    }
+
+    const pokemonId = item.dataset.id;
+    window.location.href = `details.html?id=${pokemonId}`;
+});
 
 function nextPage() {
     offset += limit;

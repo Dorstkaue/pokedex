@@ -5,6 +5,12 @@ pokeApi.getPokemonDetail = (pokemon) => {
         .then((response) => response.json())
 }
 
+pokeApi.getPokemonById = (id) => {
+    return fetch(`https://pokeapi.co/api/v2/pokemon/${id}`)
+        .then((response) => response.json())
+        .catch((error) => console.log(error));
+}
+
 pokeApi.getPokemons = (offset = 0, limit = 5) => {
     const url = `https://pokeapi.co/api/v2/pokemon?offset=${offset}&limit=${limit}`;
     return fetch(url)
